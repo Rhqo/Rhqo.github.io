@@ -217,11 +217,12 @@ const EDUCATION = [
   },
 ];
 
-/* text 는 HTML 허용 */
+/* text 와 detail 은 HTML 허용. detail 은 선택 사항으로, 제목 아래 줄에 들여써서 표시됩니다. */
 const AWARDS = [
   {
     year: "2026",
-    text: "KIST Future Foundation–KT&amp;G Scholar (Scholarship Award) — selected as a 2026 scholar for academic and research achievements",
+    text: "KIST Future Foundation–KT&amp;G Scholar (Scholarship Award)",
+    detail: "Selected as a 2026 scholar for academic and research achievements.",
   },
   { year: "2023", text: "Top Prize, Graduation Project “VR Encounter-Type Haptic Keyboard”" },
 ];

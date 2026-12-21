@@ -405,7 +405,12 @@
     $("awards-body").innerHTML =
       '<ul class="plain prose">' +
       AWARDS.map(function (a) {
-        return '<li><span class="when mono">' + esc(a.year) + "</span>" + a.text + "</li>";
+        return (
+          '<li><span class="when mono">' + esc(a.year) + "</span><div>" +
+          '<div class="award-title">' + a.text + "</div>" +
+          (a.detail ? '<div class="award-detail">' + a.detail + "</div>" : "") +
+          "</div></li>"
+        );
       }).join("") +
       "</ul>";
   }

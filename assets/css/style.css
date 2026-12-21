@@ -382,8 +382,9 @@ html[data-theme="dark"] .pub-tag { background: #17587a; }
 /* ---------- Awards / Skills ---------- */
 
 .plain { list-style: none; margin: 0; padding: 0; }
-.plain li { padding: 4px 0; font-size: 15px; }
-.plain .when { margin-right: 10px; }
+.plain li { display: flex; gap: 12px; padding: 4px 0; font-size: 15px; }
+.plain .when { flex: 0 0 auto; padding-top: 2px; }
+.award-detail { font-size: 14.5px; }
 
 .skills { margin: 0; }
 .skills div { display: flex; gap: 16px; padding: 4px 0; font-size: 15px; }
