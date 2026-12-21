@@ -7,7 +7,7 @@
    INTERESTS   연구 관심사 목록 (HTML 허용)
    NEWS        소식. date 는 YYYY-MM-DD, 비어 있으면 섹션이 숨겨짐
    PUBS        논문. selected:true 인 것은 Selected 탭에, 전부는 All 탭에 표시
-               (All 탭은 category 에 따라 International / Domestic 로 나뉨)
+               (All 탭은 category 에 따라 Preprints / International / Domestic 로 나뉨)
    EXPERIENCE / EDUCATION / AWARDS / SKILLS
                비어 있는 섹션은 자동으로 숨겨집니다.
 
@@ -76,7 +76,7 @@ const NEWS = [
 ];
 
 /* 논문
-   category : "international" | "domestic" (둘 다 있으면 소제목으로 나눠 표시)
+   category : "preprint" | "international" | "domestic" (둘 이상 있으면 소제목으로 나눠 표시)
    tag      : 왼쪽 꼬리표(학회 약칭). thumb 가 있으면 썸네일 위에 겹쳐 표시
    thumb    : 썸네일 그림 경로. 190×112 칸에 맞춰 잘리므로 같은 비율(약 1.7:1)로 준비
    date     : 정렬용 (YYYY-MM-DD). 월은 학회 개최 시기로 넣은 대략값
@@ -84,6 +84,23 @@ const NEWS = [
    selected : true 면 Selected 탭에도 나오고, All 탭에서는 옅은 배경으로 강조됨
    footnote / abstract / bibtex / note / thumb 는 선택 사항 */
 const PUBS = [
+  {
+    id: "lee2026every",
+    category: "preprint",
+    tag: "arXiv",
+    date: "2026-10-05",
+    title: "Every View Counts: View-Consistent Panoptic Quality for Multi-view Panoptic Segmentation",
+    authors: "Youngmin Lee, Byungha Ko, Guhnoo Yun, Dong Hwan Kim",
+    venue: "arXiv preprint",
+    links: [{ label: "arXiv", url: "https://arxiv.org/abs/2610.05911" }],
+    bibtex:
+      "@article{lee2026every,\n" +
+      "  title   = {Every View Counts: View-Consistent Panoptic Quality for Multi-view Panoptic Segmentation},\n" +
+      "  author  = {Lee, Youngmin and Ko, Byungha and Yun, Guhnoo and Kim, Dong Hwan},\n" +
+      "  journal = {arXiv preprint arXiv:2610.05911},\n" +
+      "  year    = {2026}\n" +
+      "}",
+  },
   {
     id: "ko2026h2g",
     category: "international",

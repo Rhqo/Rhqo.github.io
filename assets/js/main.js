@@ -290,8 +290,8 @@
     return li;
   }
 
-  const GROUP_LABELS = { international: "International", domestic: "Domestic" };
-  const GROUP_ORDER = ["international", "domestic"];
+  const GROUP_LABELS = { preprint: "Preprints", international: "International", domestic: "Domestic" };
+  const GROUP_ORDER = ["preprint", "international", "domestic"];
 
   function groupRank(key) {
     const i = GROUP_ORDER.indexOf(key);
