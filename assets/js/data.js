@@ -93,7 +93,6 @@ const PUBS = [
     title: "H2G: Hierarchy-Aware Hyperbolic Grouping for 3D Scenes",
     authors: "Byungha Ko*, Youngmin Lee*, Dong Hwan Kim",
     footnote: "* Equal contribution",
-    thumb: "assets/img/pub-h2g.webp",
     venue: "Advances in Neural Information Processing Systems (NeurIPS), Sydney, Australia",
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2605.11967" },
@@ -186,7 +185,7 @@ const EXPERIENCE = [
     title: "M.S. Student Researcher",
     sub: "Intelligence and Interaction Research Center, Korea Institute of Science and Technology (KIST)<br>Advisor: Dr. Dong Hwan Kim",
     bullets: [
-      "Worked on hierarchical 3D scene grouping and on vision for tomato harvesting robots.",
+      "Proposed H2G, a 3D feature field that represents fine-to-coarse 3D scene groups in a single embedding space (NeurIPS 2026, co-first author).",
     ],
   },
   {
