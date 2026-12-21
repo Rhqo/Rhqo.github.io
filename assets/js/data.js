@@ -228,7 +228,7 @@ const AWARDS = [
 ];
 
 const SKILLS = [
-  { label: "3D Vision", items: ["NeRF", "3D Gaussian Splatting (Nerfstudio, gsplat)", "COLMAP", "Feature Field Distillation"] },
+  { label: "3D Vision", items: ["NeRF", "3D Gaussian Splatting (Nerfstudio, gsplat)", "COLMAP"] },
   { label: "Languages", items: ["Python", "C/C++", "C#"] },
   { label: "Frameworks & Tools", items: ["PyTorch", "TensorFlow", "OpenCV", "Unity", "OpenGL"] },
 ];
