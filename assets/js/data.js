@@ -140,7 +140,6 @@ const PUBS = [
   {
     id: "ko2026tomato",
     category: "domestic",
-    selected: true,
     tag: "KRoC",
     date: "2026-02-01",
     title: "Tomato Plant Structure Analysis System using Multimodal Feature Splatting for Automated Tomato Harvesting Robot",
