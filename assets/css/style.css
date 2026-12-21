@@ -1,47 +1,51 @@
 /* ==========================================================================
    Byungha Ko — homepage
    고정 사이드바 + 스크롤 본문 (Minimal Light 계열 레이아웃).
+   테마: 세리프 제목 + 짙은 녹색(forest) 포인트. 색은 아래 변수에서만 바꿉니다.
    내용은 assets/js/data.js 에 있고, 이 파일은 모양만 담당합니다.
    ========================================================================== */
 
 :root {
   --bg: #ffffff;
-  --text: #595959;
-  --text-strong: #222222;
-  --text-muted: #6f6f6f;
-  --heading: #043361;
-  --accent: #fba524;
-  --accent-strong: #c47600;
-  --link: #006699;
-  --link-hover: #004d73;
-  --tint: #eaf4ff;
-  --note: #d8412f;
-  --line: #e5e5e5;
-  --panel: #f8f9fa;
-  --panel-line: #e9ecef;
-  --btn: #1a1a1a;
-  --shadow: rgba(0, 0, 0, 0.3);
-  --ghost: #dcdcdc;
+  --text: #474d49;
+  --text-strong: #16211c;
+  --text-muted: #727a75;
+  --heading: #16211c;
+  --accent: #2f6b4f;
+  --accent-strong: #2f6b4f;
+  --link: #2a6349;
+  --link-hover: #17402e;
+  --tint: #edf5f0;
+  --note: #b3261e;
+  --line: #e3e7e4;
+  --panel: #f6f8f6;
+  --panel-line: #e8ece9;
+  --btn: #16211c;
+  --tag: #2f6b4f;
+  --shadow: rgba(0, 0, 0, 0.16);
+  --ghost: #d5dbd7;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", "Noto Serif KR", serif;
 }
 
 html[data-theme="dark"] {
-  --bg: #20212b;
-  --text: #dadbdf;
+  --bg: #141917;
+  --text: #d2d8d4;
   --text-strong: #ffffff;
-  --text-muted: #9a9ba5;
-  --heading: #3eb7f0;
-  --accent: #fba524;
-  --accent-strong: #fba524;
-  --link: #3eb7f0;
-  --link-hover: #7fd0f5;
-  --tint: rgba(36, 150, 203, 0.22);
-  --note: #ff6f61;
-  --line: #3a3b47;
-  --panel: #262733;
-  --panel-line: #34353f;
-  --btn: #dadbdf;
-  --shadow: rgba(0, 0, 0, 0.6);
-  --ghost: #3f404c;
+  --text-muted: #919a95;
+  --heading: #eef3f0;
+  --accent: #6fcf9f;
+  --accent-strong: #6fcf9f;
+  --link: #86d9ae;
+  --link-hover: #b9ebd0;
+  --tint: rgba(111, 207, 159, 0.12);
+  --note: #ff8a80;
+  --line: #29302c;
+  --panel: #1b211e;
+  --panel-line: #29302c;
+  --btn: #d2d8d4;
+  --tag: #245a41;
+  --shadow: rgba(0, 0, 0, 0.55);
+  --ghost: #38413c;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -52,7 +56,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 16px/1.6 "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+  font: 16.5px/1.6 "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
     "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.25s ease, color 0.25s ease;
@@ -110,7 +114,9 @@ strong, b { color: var(--text-strong); }
 .sidebar h1 {
   margin: 0 0 4px;
   color: var(--heading);
-  font-size: 26px;
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 600;
   line-height: 1.2;
 }
 
@@ -121,8 +127,8 @@ strong, b { color: var(--text-strong); }
 .sidebar .affiliation a:hover { color: var(--link-hover); }
 
 .mono {
-  font-family: "Ubuntu Mono", Menlo, Consolas, monospace;
-  font-size: 13.5px;
+  font-family: "Source Code Pro", Menlo, Consolas, monospace;
+  font-size: 12.5px;
   color: var(--text-muted);
 }
 .sidebar .email { word-break: break-all; }
@@ -159,7 +165,7 @@ strong, b { color: var(--text-strong); }
 .side-nav li { margin: 5px 0; }
 .side-nav a { color: var(--text); }
 .side-nav a:hover { color: var(--link-hover); text-decoration: none; }
-.side-nav a.active { color: var(--heading); font-weight: 700; }
+.side-nav a.active { color: var(--accent); font-weight: 700; }
 .side-nav .ext::after { content: " \2197"; font-size: 0.85em; }
 
 .theme-toggle {
@@ -189,20 +195,23 @@ strong, b { color: var(--text-strong); }
 .block[hidden] { display: none; }
 
 h2 {
-  margin: 2px 0 15px;
+  margin: 2px 0 16px;
+  padding-left: 12px;
+  border-left: 4px solid var(--accent);
   color: var(--heading);
-  font-size: 157%;
-  line-height: 1.1;
-  text-decoration: underline;
-  text-decoration-color: var(--accent);
-  text-decoration-thickness: 3px;
-  text-underline-offset: 7px;
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.15;
 }
 
 h3 {
   margin: 14px 0 6px;
-  color: var(--heading);
+  color: var(--text-strong);
+  font-family: var(--serif);
   font-size: 110%;
+  font-style: italic;
+  font-weight: 500;
   line-height: 1.2;
 }
 
@@ -220,7 +229,7 @@ h3 {
   padding: 0.12rem 0.55rem;
   background: none;
   border: 1px solid var(--btn);
-  border-radius: 4px;
+  border-radius: 2px;
   color: var(--btn);
   font: inherit;
   font-size: 12.5px;
@@ -260,7 +269,7 @@ h3 {
   padding: 16px 20px;
   background: var(--panel);
   border: 1px solid var(--panel-line);
-  border-radius: 8px;
+  border-radius: 2px;
 }
 .news ul { list-style: none; margin: 0; padding: 0; }
 .news li { display: flex; gap: 14px; padding: 5px 0; font-size: 15px; }
@@ -280,7 +289,7 @@ h3 {
   cursor: pointer;
 }
 .pub-tab:hover { color: var(--heading); }
-.pub-tab.active { background: var(--tint); color: var(--heading); font-weight: 700; }
+.pub-tab.active { background: var(--tint); color: var(--accent); font-weight: 700; }
 .pub-tabs .sep { color: var(--text-muted); }
 
 .pub-group { margin: 22px 0 12px; padding-bottom: 5px; border-bottom: 1px solid var(--line); }
@@ -310,8 +319,8 @@ h3 {
   flex: 0 0 64px;
   margin-top: 3px;
   padding: 2px 0;
-  border-radius: 3px;
-  background: var(--heading);
+  border-radius: 2px;
+  background: var(--tag);
   color: #ffffff;
   font-size: 11px;
   font-weight: 700;
@@ -319,7 +328,6 @@ h3 {
   line-height: 1.5;
   text-align: center;
 }
-html[data-theme="dark"] .pub-tag { background: #17587a; }
 
 .pub-thumb { position: relative; flex: 0 0 190px; }
 .pub-thumb img {
@@ -341,11 +349,11 @@ html[data-theme="dark"] .pub-tag { background: #17587a; }
 }
 
 .pub-main { flex: 1 1 auto; min-width: 0; }
-.pub-title { margin-bottom: 3px; font-size: 16.5px; font-weight: 700; line-height: 1.35; color: var(--text-strong); }
+.pub-title { margin-bottom: 3px; font-family: var(--serif); font-size: 17.5px; font-weight: 600; line-height: 1.35; color: var(--text-strong); }
 .pub-title a { color: inherit; }
 .pub-title a:hover { color: var(--link-hover); text-decoration: none; }
 .pub-authors { margin-bottom: 2px; font-size: 14.5px; }
-.pub-authors .me { color: var(--heading); font-weight: 700; }
+.pub-authors .me { color: var(--text-strong); font-weight: 700; }
 .pub-footnote { color: var(--text-muted); font-size: 13px; white-space: nowrap; }
 .pub-venue { margin-bottom: 6px; font-size: 14.5px; font-style: italic; }
 .pub-note { margin-left: 4px; color: var(--note); font-size: 13.5px; font-weight: 700; }
@@ -364,7 +372,7 @@ html[data-theme="dark"] .pub-tag { background: #17587a; }
 .pub-extra p { margin: 0; }
 .pub-extra pre {
   margin: 0 0 8px;
-  font: 12.5px/1.5 "Ubuntu Mono", Menlo, Consolas, monospace;
+  font: 12.5px/1.5 "Source Code Pro", Menlo, Consolas, monospace;
   white-space: pre-wrap;
   word-break: break-word;
 }
@@ -372,9 +380,9 @@ html[data-theme="dark"] .pub-tag { background: #17587a; }
 /* ---------- Experience / Education ---------- */
 
 .entry { display: flex; gap: 16px; margin-bottom: 20px; }
-.entry .when { flex: 0 0 132px; padding-top: 3px; white-space: nowrap; }
+.entry .when { flex: 0 0 150px; padding-top: 4px; white-space: nowrap; }
 .entry-body { flex: 1 1 auto; min-width: 0; }
-.entry-title { color: var(--text-strong); font-size: 15.5px; font-weight: 700; }
+.entry-title { color: var(--text-strong); font-family: var(--serif); font-size: 16.5px; font-weight: 600; }
 .entry-sub { font-size: 14.5px; }
 .entry-body ul { margin: 6px 0 0; padding-left: 1.15em; font-size: 14.5px; }
 .entry-body li { margin: 2px 0; }
