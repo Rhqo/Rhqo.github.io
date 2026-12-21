@@ -10,7 +10,7 @@
    EXPERIENCE / EDUCATION / AWARDS / SKILLS
                비어 있는 섹션은 자동으로 숨겨집니다.
 
-   초안 출처: CV(2025-04 판), 블로그 About, arXiv. "확인 필요" 표시를 검토하세요.
+   초안 출처: CV(2025-04 판), arXiv. "확인 필요" 표시를 검토하세요.
    ========================================================================== */
 
 const SITE = {
@@ -26,7 +26,7 @@ const SITE = {
   scholar: null,   // 예: "https://scholar.google.com/citations?user=..."
   linkedin: null,
   twitter: null,
-  blog: "/blog/",
+  blog: null,
   cvLink: null,    // 예: "assets/pdf/CV_Byungha_Ko.pdf" (파일을 넣으면 버튼이 생김)
   portrait: "assets/img/profile.webp",
   updated: "2026-12-21",
@@ -39,8 +39,7 @@ where I work on vision-language models for situation awareness and open-world ob
 I received my B.S. in Computer Engineering from
 <a href="https://www.hongik.ac.kr" target="_blank" rel="noopener">Hongik University</a> in 2025.</p>
 <p>I want to understand recent research and the algorithms behind it in depth, especially
-vision-language models (VLMs) and visual foundation models (VFMs). I keep my study notes on my
-<a href="/blog/">blog</a> — a personal knowledge repository, so the notes there may not always be accurate.</p>
+vision-language models (VLMs) and visual foundation models (VFMs).</p>
 `;
 
 const INTERESTS = [

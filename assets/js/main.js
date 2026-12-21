@@ -427,7 +427,7 @@
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
       try {
-        localStorage.setItem("theme", next); // /blog(Quartz)와 같은 키를 써서 선택이 이어진다
+        localStorage.setItem("theme", next);
       } catch (e) {}
       label();
     });
