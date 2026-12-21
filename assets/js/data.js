@@ -6,7 +6,8 @@
    ABOUT_HTML  About 문단 (HTML 허용)
    INTERESTS   연구 관심사 목록 (HTML 허용)
    NEWS        소식. date 는 YYYY-MM-DD, 비어 있으면 섹션이 숨겨짐
-   PUBS        논문. category 가 둘 이상이면 International / Domestic 로 나눠 표시
+   PUBS        논문. selected:true 인 것은 Selected 탭에, 전부는 All 탭에 표시
+               (All 탭은 category 에 따라 International / Domestic 로 나뉨)
    EXPERIENCE / EDUCATION / AWARDS / SKILLS
                비어 있는 섹션은 자동으로 숨겨집니다.
 
@@ -54,15 +55,15 @@ const INTERESTS = [
 const NEWS = [
   {
     date: "2026-12-02",
-    html: "Selected as a 2026 KIST Future Foundation–KT&amp;G Scholar.",
+    html: "Selected as a 2026 <strong>KIST Future Foundation–KT&amp;G Scholar</strong>.",
   },
   {
     date: "2026-09-24",
-    html: '<a href="#ko2026h2g">H2G</a> was accepted to NeurIPS 2026.',
+    html: 'One paper on hierarchical 3D scene grouping has been accepted to <strong>NeurIPS 2026</strong>. <a href="#ko2026h2g">[paper]</a> <a href="https://github.com/Rhqo/H2G" target="_blank" rel="noopener">[code]</a>',
   },
   {
     date: "2026-07-01",
-    html: "Two co-authored papers appear at EMBC 2026 in Toronto.",
+    html: 'Two papers on context-aware daily-life monitoring with egocentric vision and EEG have been accepted to <strong>EMBC 2026</strong>. <a href="#kim2026pebci">[paper 1]</a> <a href="#hyung2026arousal">[paper 2]</a>',
   },
   {
     date: "2025-09-01",
@@ -80,11 +81,13 @@ const NEWS = [
    thumb    : 썸네일 그림 경로. 190×112 칸에 맞춰 잘리므로 같은 비율(약 1.7:1)로 준비
    date     : 정렬용 (YYYY-MM-DD). 월은 학회 개최 시기로 넣은 대략값
    links    : [{label, url}] 순서대로 버튼. 첫 링크가 제목 링크가 됨
-   footnote / abstract / bibtex / note / thumb / selected 는 선택 사항 */
+   selected : true 면 Selected 탭에도 나오고, All 탭에서는 옅은 배경으로 강조됨
+   footnote / abstract / bibtex / note / thumb 는 선택 사항 */
 const PUBS = [
   {
     id: "ko2026h2g",
     category: "international",
+    selected: true,
     tag: "NeurIPS",
     date: "2026-12-01",
     title: "H2G: Hierarchy-Aware Hyperbolic Grouping for 3D Scenes",
@@ -137,6 +140,7 @@ const PUBS = [
   {
     id: "ko2026tomato",
     category: "domestic",
+    selected: true,
     tag: "KRoC",
     date: "2026-02-01",
     title: "Tomato Plant Structure Analysis System using Multimodal Feature Splatting for Automated Tomato Harvesting Robot",

@@ -373,6 +373,10 @@
         }
       };
       window.addEventListener("hashchange", resolveHash);
+      /* 같은 #링크를 다시 눌러도(해시가 안 바뀌어도) 동작하도록 */
+      document.addEventListener("click", function (e) {
+        if (e.target.closest && e.target.closest('a[href^="#"]')) setTimeout(resolveHash, 0);
+      });
       resolveHash();
     }
 
