@@ -185,7 +185,7 @@ const EXPERIENCE = [
     title: "M.S. Student Researcher",
     sub: "Intelligence and Interaction Research Center, Korea Institute of Science and Technology (KIST)<br>Advisor: Dr. Dong Hwan Kim",
     bullets: [
-      "Proposed H2G, a 3D feature field that represents fine-to-coarse 3D scene groups in a single embedding space (NeurIPS 2026, co-first author).",
+      "Developed a 3D feature field that groups scenes hierarchically, from object parts to whole objects, in a single hyperbolic embedding space.",
     ],
   },
   {
