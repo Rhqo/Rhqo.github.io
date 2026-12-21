@@ -246,7 +246,12 @@
     main.appendChild(
       h("div", "pub-title", href ? "<a " + linkAttrs(href) + ">" + esc(p.title) + "</a>" : esc(p.title))
     );
-    if (p.authors) main.appendChild(h("div", "pub-authors", highlightMe(p.authors)));
+    if (p.authors) {
+      main.appendChild(
+        h("div", "pub-authors", highlightMe(p.authors) +
+          (p.footnote ? ' <span class="pub-footnote">(' + esc(p.footnote) + ")</span>" : ""))
+      );
+    }
 
     const venue = [p.venue, (p.date || "").slice(0, 4)].filter(Boolean).map(esc).join(", ");
     if (venue || p.note) {
@@ -285,6 +290,14 @@
     return li;
   }
 
+  const GROUP_LABELS = { international: "International", domestic: "Domestic" };
+  const GROUP_ORDER = ["international", "domestic"];
+
+  function groupRank(key) {
+    const i = GROUP_ORDER.indexOf(key);
+    return i === -1 ? GROUP_ORDER.length : i;
+  }
+
   function renderPubs() {
     if (!PUBS.length) return hide("publications");
     const root = $("pubs-body");
@@ -292,18 +305,33 @@
     const selected = sorted.filter(function (p) { return p.selected; });
     const useTabs = selected.length > 0 && selected.length < sorted.length;
 
-    /* 전체 목록: 연도 구분선과 함께 */
-    const allList = h("ul", "pubs");
-    let lastYear = null;
+    /* 전체 목록: category 가 둘 이상이면 소제목으로 나누고, 아니면 연도 구분선을 넣는다 */
+    const allList = h("div");
+    const groups = [];
     sorted.forEach(function (p) {
-      const y = (p.date || "").slice(0, 4);
-      if (y && y !== lastYear) {
-        const mark = h("li", "year-mark", y);
-        mark.setAttribute("aria-hidden", "true");
-        allList.appendChild(mark);
-        lastYear = y;
-      }
-      allList.appendChild(pubItem(p, { anchor: true, markSelected: useTabs }));
+      const key = p.category || "";
+      let g = groups.filter(function (x) { return x.key === key; })[0];
+      if (!g) groups.push((g = { key: key, items: [] }));
+      g.items.push(p);
+    });
+    groups.sort(function (a, b) { return groupRank(a.key) - groupRank(b.key); });
+    const grouped = groups.length > 1;
+
+    groups.forEach(function (g) {
+      if (grouped) allList.appendChild(h("h3", "pub-group", esc(GROUP_LABELS[g.key] || g.key || "Other")));
+      const ul = h("ul", "pubs");
+      let lastYear = null;
+      g.items.forEach(function (p) {
+        const y = (p.date || "").slice(0, 4);
+        if (!grouped && y && y !== lastYear) {
+          const mark = h("li", "year-mark", y);
+          mark.setAttribute("aria-hidden", "true");
+          ul.appendChild(mark);
+          lastYear = y;
+        }
+        ul.appendChild(pubItem(p, { anchor: true, markSelected: useTabs }));
+      });
+      allList.appendChild(ul);
     });
 
     if (!useTabs) {

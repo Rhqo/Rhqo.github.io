@@ -283,7 +283,10 @@ h3 {
 .pub-tab.active { background: var(--tint); color: var(--heading); font-weight: 700; }
 .pub-tabs .sep { color: var(--text-muted); }
 
+.pub-group { margin: 22px 0 12px; padding-bottom: 5px; border-bottom: 1px solid var(--line); }
+.pub-group:first-child { margin-top: 0; }
 .pubs { list-style: none; margin: 0; padding: 0; }
+.pubs > li:last-child { margin-bottom: 0; }
 .pubs > li { margin-bottom: 20px; scroll-margin-top: 24px; }
 
 .pubs > .year-mark {
@@ -342,6 +345,7 @@ html[data-theme="dark"] .pub-tag { background: #17587a; }
 .pub-title a:hover { color: var(--link-hover); text-decoration: none; }
 .pub-authors { margin-bottom: 2px; font-size: 14.5px; }
 .pub-authors .me { color: var(--heading); font-weight: 700; }
+.pub-footnote { color: var(--text-muted); font-size: 13px; white-space: nowrap; }
 .pub-venue { margin-bottom: 6px; font-size: 14.5px; font-style: italic; }
 .pub-note { margin-left: 4px; color: var(--note); font-size: 13.5px; font-weight: 700; }
 .pub-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
@@ -382,7 +386,7 @@ html[data-theme="dark"] .pub-tag { background: #17587a; }
 
 .skills { margin: 0; }
 .skills div { display: flex; gap: 16px; padding: 4px 0; font-size: 15px; }
-.skills dt { flex: 0 0 132px; color: var(--text-strong); font-weight: 700; }
+.skills dt { flex: 0 0 150px; color: var(--text-strong); font-weight: 700; }
 .skills dd { margin: 0; }
 
 /* ---------- Footer ---------- */
