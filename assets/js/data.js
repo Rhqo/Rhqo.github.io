@@ -11,7 +11,7 @@
    EXPERIENCE / EDUCATION / AWARDS / SKILLS
                비어 있는 섹션은 자동으로 숨겨집니다.
 
-   출처: CV_Byungha_Ko.docx (2026-12). 성적·전화번호는 싣지 않습니다.
+   출처: CV (2026-12). 성적·전화번호는 싣지 않습니다.
    ========================================================================== */
 
 const SITE = {
@@ -27,7 +27,7 @@ const SITE = {
   linkedin: null,
   twitter: null,
   blog: null,
-  cvLink: null,    // 예: "assets/pdf/CV_Byungha_Ko.pdf" (파일을 넣으면 버튼이 생김)
+  cvLink: "assets/pdf/CV_Byungha_Ko.pdf", // 전화번호·성적을 뺀 웹용 사본
   portrait: "assets/img/profile.webp",
   updated: "2026-12-21",
 };
@@ -39,8 +39,9 @@ const ABOUT_HTML = `
 I am a student researcher at the Intelligence and Interaction Research Center, KIST, advised by Dr. Dong Hwan Kim.
 Before that, I received my B.S. in Computer Engineering from
 <a href="https://www.hongik.ac.kr" target="_blank" rel="noopener">Hongik University</a>.</p>
-<p>I am interested in computer vision and deep learning, especially in how models understand the
-structure of 3D scenes.</p>
+<p>I would like to gain a deep understanding of computer vision and deep learning, especially in 3D vision.
+Recently, I have been particularly interested in how models reconstruct, represent, and understand 3D scenes
+from images.</p>
 <p><strong><em style="color:var(--heading)">I am looking for a Ph.D. position starting in Fall 2027.</em></strong></p>
 `;
 
@@ -90,7 +91,8 @@ const PUBS = [
     tag: "arXiv",
     date: "2026-10-05",
     title: "Every View Counts: View-Consistent Panoptic Quality for Multi-view Panoptic Segmentation",
-    authors: "Youngmin Lee, Byungha Ko, Guhnoo Yun, Dong Hwan Kim",
+    authors: "Youngmin Lee*, Byungha Ko*, Guhnoo Yun, Dong Hwan Kim",
+    footnote: "* Equal contribution",
     venue: "arXiv preprint",
     links: [{ label: "arXiv", url: "https://arxiv.org/abs/2610.05911" }],
     bibtex:
