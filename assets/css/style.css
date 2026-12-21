@@ -7,9 +7,9 @@
 
 :root {
   --bg: #ffffff;
-  --text: #474d49;
+  --text: #2b312d;
   --text-strong: #16211c;
-  --text-muted: #727a75;
+  --text-muted: #555d58;
   --heading: #16211c;
   --accent: #2f6b4f;
   --accent-strong: #2f6b4f;
@@ -29,9 +29,9 @@
 
 html[data-theme="dark"] {
   --bg: #141917;
-  --text: #d2d8d4;
+  --text: #e0e5e2;
   --text-strong: #ffffff;
-  --text-muted: #919a95;
+  --text-muted: #a9b2ad;
   --heading: #eef3f0;
   --accent: #6fcf9f;
   --accent-strong: #6fcf9f;
@@ -42,7 +42,7 @@ html[data-theme="dark"] {
   --line: #29302c;
   --panel: #1b211e;
   --panel-line: #29302c;
-  --btn: #d2d8d4;
+  --btn: #e0e5e2;
   --tag: #245a41;
   --shadow: rgba(0, 0, 0, 0.55);
   --ghost: #38413c;
@@ -128,7 +128,7 @@ strong, b { color: var(--text-strong); }
 
 .mono {
   font-family: "Source Code Pro", Menlo, Consolas, monospace;
-  font-size: 12.5px;
+  font-size: 13px;
   color: var(--text-muted);
 }
 .sidebar .email { word-break: break-all; }
