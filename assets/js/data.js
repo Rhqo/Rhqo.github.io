@@ -39,7 +39,7 @@ const ABOUT_HTML = `
 I am a student researcher at the Intelligence and Interaction Research Center, KIST, advised by Dr. Dong Hwan Kim.
 Before that, I received my B.S. in Computer Engineering from
 <a href="https://www.hongik.ac.kr" target="_blank" rel="noopener">Hongik University</a>.</p>
-<p>I would like to gain a deep understanding of computer vision and deep learning, especially in 3D vision.
+<p>My research interests lie in computer vision and deep learning, especially 3D vision.
 Recently, I have been particularly interested in how models reconstruct, represent, and understand 3D scenes
 from images.</p>
 <p><strong><em style="color:var(--heading)">I am looking for a Ph.D. position starting in Fall 2027.</em></strong></p>
