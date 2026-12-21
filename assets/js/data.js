@@ -39,8 +39,7 @@ I am a student researcher at the Intelligence and Interaction Research Center, K
 Before that, I received my B.S. in Computer Engineering from
 <a href="https://www.hongik.ac.kr" target="_blank" rel="noopener">Hongik University</a>.</p>
 <p>I am interested in computer vision and deep learning, especially in how models understand the
-structure of 3D scenes. My recent work, <a href="#ko2026h2g">H2G</a>, groups 3D scenes at multiple levels,
-from object parts to complete objects.</p>
+structure of 3D scenes.</p>
 <p><strong><em style="color:var(--heading)">I am looking for a Ph.D. position starting in Fall 2027.</em></strong></p>
 `;
 
@@ -58,8 +57,8 @@ const NEWS = [
     html: "Selected as a 2026 KIST Future Foundation–KT&amp;G Scholar.",
   },
   {
-    date: "2026-12-01",
-    html: '<a href="#ko2026h2g">H2G</a> appears at NeurIPS 2026 in Sydney.',
+    date: "2026-09-24",
+    html: '<a href="#ko2026h2g">H2G</a> was accepted to NeurIPS 2026.',
   },
   {
     date: "2026-07-01",
@@ -77,8 +76,8 @@ const NEWS = [
 
 /* 논문
    category : "international" | "domestic" (둘 다 있으면 소제목으로 나눠 표시)
-   tag      : 왼쪽 꼬리표(학회 약칭). thumb 가 있으면 제목 위에 표시
-   thumb    : 썸네일 그림 경로. 그림 비율 그대로 표시되므로 가로로 긴 그림이 잘 맞음
+   tag      : 왼쪽 꼬리표(학회 약칭). thumb 가 있으면 썸네일 위에 겹쳐 표시
+   thumb    : 썸네일 그림 경로. 190×112 칸에 맞춰 잘리므로 같은 비율(약 1.7:1)로 준비
    date     : 정렬용 (YYYY-MM-DD). 월은 학회 개최 시기로 넣은 대략값
    links    : [{label, url}] 순서대로 버튼. 첫 링크가 제목 링크가 됨
    footnote / abstract / bibtex / note / thumb / selected 는 선택 사항 */
