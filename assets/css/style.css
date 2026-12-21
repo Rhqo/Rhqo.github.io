@@ -56,7 +56,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 16.5px/1.6 "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+  font: 17.5px/1.6 "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
     "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.25s ease, color 0.25s ease;
@@ -115,20 +115,20 @@ strong, b { color: var(--text-strong); }
   margin: 0 0 4px;
   color: var(--heading);
   font-family: var(--serif);
-  font-size: 28px;
+  font-size: 29px;
   font-weight: 600;
   line-height: 1.2;
 }
 
 .sidebar p { margin: 0; }
-.sidebar .position { color: var(--text-strong); font-size: 1.02rem; }
-.sidebar .affiliation { font-size: 0.95rem; margin-bottom: 8px; }
+.sidebar .position { color: var(--text-strong); font-size: 17.5px; }
+.sidebar .affiliation { font-size: 16.5px; margin-bottom: 8px; }
 .sidebar .affiliation a { color: inherit; }
 .sidebar .affiliation a:hover { color: var(--link-hover); }
 
 .mono {
   font-family: "Source Code Pro", Menlo, Consolas, monospace;
-  font-size: 13px;
+  font-size: 13.5px;
   color: var(--text-muted);
 }
 .sidebar .email { word-break: break-all; }
@@ -160,7 +160,7 @@ strong, b { color: var(--text-strong); }
   margin: 14px 0 0;
   padding: 14px 28px 0;
   border-top: 1px solid var(--line);
-  font-size: 14.5px;
+  font-size: 15.5px;
 }
 .side-nav li { margin: 5px 0; }
 .side-nav a { color: var(--text); }
@@ -176,7 +176,7 @@ strong, b { color: var(--text-strong); }
   border-radius: 999px;
   color: var(--text);
   font: inherit;
-  font-size: 13px;
+  font-size: 14px;
   cursor: pointer;
   transition: border-color 0.2s ease, color 0.2s ease;
 }
@@ -200,7 +200,7 @@ h2 {
   border-left: 4px solid var(--accent);
   color: var(--heading);
   font-family: var(--serif);
-  font-size: 1.5rem;
+  font-size: 26px;
   font-weight: 600;
   line-height: 1.15;
 }
@@ -232,7 +232,7 @@ h3 {
   border-radius: 2px;
   color: var(--btn);
   font: inherit;
-  font-size: 12.5px;
+  font-size: 13.5px;
   line-height: 1.55;
   cursor: pointer;
   transition: color 0.15s ease, border-color 0.15s ease;
@@ -245,7 +245,7 @@ h3 {
   border: 0;
   color: var(--link);
   font: inherit;
-  font-size: 14px;
+  font-size: 15px;
   cursor: pointer;
 }
 .link-btn:hover { color: var(--link-hover); text-decoration: underline; }
@@ -272,8 +272,8 @@ h3 {
   border-radius: 2px;
 }
 .news ul { list-style: none; margin: 0; padding: 0; }
-.news li { display: flex; gap: 14px; padding: 5px 0; font-size: 15px; }
-.news .when { flex: 0 0 76px; padding-top: 1.5px; white-space: nowrap; }
+.news li { display: flex; gap: 14px; padding: 5px 0; font-size: 16px; }
+.news .when { flex: 0 0 80px; padding-top: 2px; white-space: nowrap; }
 
 /* ---------- Publications ---------- */
 
@@ -285,7 +285,7 @@ h3 {
   border-radius: 4px;
   color: var(--text);
   font: inherit;
-  font-size: 15px;
+  font-size: 16px;
   cursor: pointer;
 }
 .pub-tab:hover { color: var(--heading); }
@@ -316,15 +316,15 @@ h3 {
 
 /* 썸네일이 없을 때: 학회 약칭을 왼쪽 꼬리표로 */
 .pub-tag {
-  flex: 0 0 64px;
-  margin-top: 3px;
+  flex: 0 0 68px;
+  margin-top: 4px;
   padding: 2px 0;
   border-radius: 2px;
   background: var(--tag);
   color: #ffffff;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.4px;
+  letter-spacing: 0.3px;
   line-height: 1.5;
   text-align: center;
 }
@@ -349,14 +349,14 @@ h3 {
 }
 
 .pub-main { flex: 1 1 auto; min-width: 0; }
-.pub-title { margin-bottom: 3px; font-family: var(--serif); font-size: 17.5px; font-weight: 600; line-height: 1.35; color: var(--text-strong); }
+.pub-title { margin-bottom: 3px; font-family: var(--serif); font-size: 18.5px; font-weight: 600; line-height: 1.35; color: var(--text-strong); }
 .pub-title a { color: inherit; }
 .pub-title a:hover { color: var(--link-hover); text-decoration: none; }
-.pub-authors { margin-bottom: 2px; font-size: 14.5px; }
+.pub-authors { margin-bottom: 2px; font-size: 15.5px; }
 .pub-authors .me { color: var(--text-strong); font-weight: 700; }
-.pub-footnote { color: var(--text-muted); font-size: 13px; white-space: nowrap; }
-.pub-venue { margin-bottom: 6px; font-size: 14.5px; font-style: italic; }
-.pub-note { margin-left: 4px; color: var(--note); font-size: 13.5px; font-weight: 700; }
+.pub-footnote { color: var(--text-muted); font-size: 14px; white-space: nowrap; }
+.pub-venue { margin-bottom: 6px; font-size: 15.5px; font-style: italic; }
+.pub-note { margin-left: 4px; color: var(--note); font-size: 14.5px; font-weight: 700; }
 .pub-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 
 .pub-extra {
@@ -366,13 +366,13 @@ h3 {
   background: var(--panel);
   border: 1px solid var(--panel-line);
   border-radius: 6px;
-  font-size: 14px;
+  font-size: 15px;
 }
 .pub-extra.open { display: block; }
 .pub-extra p { margin: 0; }
 .pub-extra pre {
   margin: 0 0 8px;
-  font: 12.5px/1.5 "Source Code Pro", Menlo, Consolas, monospace;
+  font: 13px/1.5 "Source Code Pro", Menlo, Consolas, monospace;
   white-space: pre-wrap;
   word-break: break-word;
 }
@@ -380,23 +380,23 @@ h3 {
 /* ---------- Experience / Education ---------- */
 
 .entry { display: flex; gap: 16px; margin-bottom: 20px; }
-.entry .when { flex: 0 0 150px; padding-top: 4px; white-space: nowrap; }
+.entry .when { flex: 0 0 164px; padding-top: 5px; white-space: nowrap; }
 .entry-body { flex: 1 1 auto; min-width: 0; }
-.entry-title { color: var(--text-strong); font-family: var(--serif); font-size: 16.5px; font-weight: 600; }
-.entry-sub { font-size: 14.5px; }
-.entry-body ul { margin: 6px 0 0; padding-left: 1.15em; font-size: 14.5px; }
+.entry-title { color: var(--text-strong); font-family: var(--serif); font-size: 17.5px; font-weight: 600; }
+.entry-sub { font-size: 15.5px; }
+.entry-body ul { margin: 6px 0 0; padding-left: 1.15em; font-size: 15.5px; }
 .entry-body li { margin: 2px 0; }
 
 /* ---------- Awards / Skills ---------- */
 
 .plain { list-style: none; margin: 0; padding: 0; }
-.plain li { display: flex; gap: 12px; padding: 4px 0; font-size: 15px; }
+.plain li { display: flex; gap: 12px; padding: 4px 0; font-size: 16px; }
 .plain .when { flex: 0 0 auto; padding-top: 2px; }
-.award-detail { font-size: 14.5px; }
+.award-detail { font-size: 15.5px; }
 
 .skills { margin: 0; }
-.skills div { display: flex; gap: 16px; padding: 4px 0; font-size: 15px; }
-.skills dt { flex: 0 0 150px; color: var(--text-strong); font-weight: 700; }
+.skills div { display: flex; gap: 16px; padding: 4px 0; font-size: 16px; }
+.skills dt { flex: 0 0 164px; color: var(--text-strong); font-weight: 700; }
 .skills dd { margin: 0; }
 
 /* ---------- Footer ---------- */
@@ -409,7 +409,7 @@ h3 {
   padding: 18px 0 40px;
   border-top: 1px solid var(--line);
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: 14px;
 }
 .site-footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .site-footer a:hover { color: var(--link-hover); }
@@ -448,7 +448,7 @@ h3 {
     padding: 11px 12px;
     background: var(--bg);
     border-bottom: 1px solid var(--line);
-    font-size: 13.5px;
+    font-size: 14.5px;
     white-space: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
@@ -465,7 +465,7 @@ h3 {
   .pub.has-thumb { flex-direction: column; align-items: flex-start; gap: 10px; }
   .pub.has-thumb .pub-thumb { flex: none; }
   .pub { gap: 12px; }
-  .pub-tag { flex-basis: 52px; }
+  .pub-tag { flex-basis: 58px; }
   .entry, .skills div { flex-direction: column; gap: 2px; }
   .entry .when, .skills dt { flex: none; }
   .news li { flex-direction: column; gap: 0; }
