@@ -7,7 +7,7 @@
    INTERESTS   연구 관심사 목록 (HTML 허용)
    NEWS        소식. date 는 YYYY-MM-DD, 비어 있으면 섹션이 숨겨짐
    PUBS        논문. selected:true 인 것은 Selected 탭에, 전부는 All 탭에 표시
-               (All 탭은 category 에 따라 Preprints / International / Domestic 로 나뉨)
+               (All 탭은 category 에 따라 International / Domestic / Preprints 순으로 나뉨)
    EXPERIENCE / EDUCATION / AWARDS / SKILLS
                비어 있는 섹션은 자동으로 숨겨집니다.
 

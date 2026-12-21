@@ -291,7 +291,7 @@
   }
 
   const GROUP_LABELS = { preprint: "Preprints", international: "International", domestic: "Domestic" };
-  const GROUP_ORDER = ["preprint", "international", "domestic"];
+  const GROUP_ORDER = ["international", "domestic", "preprint"];
 
   function groupRank(key) {
     const i = GROUP_ORDER.indexOf(key);
