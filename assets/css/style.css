@@ -68,11 +68,11 @@ strong, b { color: var(--text-strong); }
 /* ---------- 레이아웃 ---------- */
 
 .page {
-  max-width: 1200px;
+  max-width: 960px; /* 본문 칸 약 620px: 한 줄 80~90자로 읽기 편한 폭 */
   margin: 0 auto;
   padding: 0 24px;
   display: flex;
-  gap: 48px;
+  gap: 56px;
 }
 
 .sidebar {
@@ -321,8 +321,8 @@ h3 {
 }
 html[data-theme="dark"] .pub-tag { background: #17587a; }
 
-/* 썸네일은 그림 비율 그대로. 넓은 화면에서 380px, 좁아지면 본문 폭의 44% 까지 줄어든다 */
-.pub-thumb { flex: 0 0 min(380px, 44%); }
+/* 썸네일은 그림 비율 그대로, 본문 폭의 46% (최대 300px) */
+.pub-thumb { flex: 0 0 min(300px, 46%); }
 .pub-thumb img {
   display: block;
   width: 100%;

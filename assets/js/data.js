@@ -22,7 +22,7 @@ const SITE = {
   emailUser: "rhqo123",
   emailDomain: "gmail.com",
   github: "https://github.com/Rhqo",
-  scholar: null,   // 예: "https://scholar.google.com/citations?user=..."
+  scholar: "https://scholar.google.com/citations?user=v0Fbc2oAAAAJ",
   linkedin: null,
   twitter: null,
   blog: null,
