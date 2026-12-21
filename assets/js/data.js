@@ -211,7 +211,7 @@ const EXPERIENCE = [
 const EDUCATION = [
   {
     when: "Sep 2025 – Present",
-    title: "M.S. in Computer Science and Engineering (AI Applications)",
+    title: "M.S. in Computer Science and Engineering",
     sub: "Korea University, Seoul, Republic of Korea<br>Joint program with the Korea Institute of Science and Technology (KIST)",
   },
   {
