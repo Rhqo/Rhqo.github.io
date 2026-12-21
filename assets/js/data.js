@@ -179,36 +179,29 @@ const PUBS = [
   },
 ];
 
-/* sub 와 bullets 는 HTML 허용 */
+/* sub 와 bullets 는 HTML 허용. 항목마다 한 줄 요약만 둡니다. */
 const EXPERIENCE = [
   {
     when: "Sep 2025 – Present",
     title: "M.S. Student Researcher",
-    sub: "Intelligence and Interaction Research Center, Korea Institute of Science and Technology (KIST), Seoul<br>Advisor: Dr. Dong Hwan Kim",
+    sub: "Intelligence and Interaction Research Center, Korea Institute of Science and Technology (KIST)<br>Advisor: Dr. Dong Hwan Kim",
     bullets: [
-      "<em>Projects:</em> Hierarchical 3D Scene Grouping · Vision Technologies for Tomato Harvesting Robots",
-      "Proposed H2G, a 3D feature field that represents fine-to-coarse 3D scene groups in a single embedding space (NeurIPS 2026, co-first author).",
-      "Developed a tomato plant structure analysis system that distills DINO and CLIP features into 3D Gaussian Splatting, without 3D supervision (KRoC 2026, first author).",
+      "Worked on hierarchical 3D scene grouping and on vision for tomato harvesting robots.",
     ],
   },
   {
     when: "Jun 2024 – Aug 2025",
     title: "Research Intern",
-    sub: "Intelligence and Interaction Research Center, Korea Institute of Science and Technology (KIST), Seoul<br>Advisor: Dr. Dong Hwan Kim",
+    sub: "Intelligence and Interaction Research Center, KIST<br>Advisor: Dr. Dong Hwan Kim",
     bullets: [
-      "<em>Project:</em> Image Analysis and Situation Awareness Techniques Based on Large Multimodal Language Models",
-      "Designed a VLM pipeline for situation awareness and open-world object detection, enabling identification and interpretation of novel objects in dynamic environments.",
-      "Implemented a real-time egocentric vision system for object detection and situation understanding using head-mounted cameras.",
+      "Built a VLM pipeline for situation awareness and open-world object detection, and a real-time egocentric vision system.",
     ],
   },
   {
     when: "Jun 2023 – Jun 2024",
     title: "Undergraduate Research Intern",
-    sub: "Human-System Interaction Research Lab, Hongik University, Seoul<br>Advisor: Prof. Jaeyoung Park",
-    bullets: [
-      "<em>Project:</em> A Multi-Modal Haptic System for Vehicle Navigation",
-      "Designed a tactile navigation device with a sparse actuator array, using Arduino and Unity.",
-    ],
+    sub: "Human-System Interaction Research Lab, Hongik University<br>Advisor: Prof. Jaeyoung Park",
+    bullets: ["Designed a tactile navigation device for vehicles with a sparse actuator array."],
   },
 ];
 

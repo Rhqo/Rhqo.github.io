@@ -379,13 +379,6 @@
       });
       resolveHash();
     }
-
-    if (SITE.scholar) {
-      root.insertAdjacentHTML(
-        "beforeend",
-        '<p class="prose" style="font-size:13px">See also <a ' + linkAttrs(SITE.scholar) + ">Google Scholar</a>.</p>"
-      );
-    }
   }
 
   /* ---------- experience / education / awards / skills ---------- */
