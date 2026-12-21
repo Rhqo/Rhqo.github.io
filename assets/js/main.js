@@ -236,13 +236,14 @@
 
     if (p.thumb) {
       row.appendChild(
-        h("div", "pub-thumb", '<img src="' + esc(p.thumb) + '" alt="" loading="lazy" width="190" height="112">' + tag)
+        h("div", "pub-thumb", '<img src="' + esc(p.thumb) + '" alt="" loading="lazy">')
       );
     } else if (tag) {
       row.insertAdjacentHTML("beforeend", tag);
     }
 
     const main = h("div", "pub-main");
+    if (p.thumb && tag) main.insertAdjacentHTML("beforeend", tag);
     main.appendChild(
       h("div", "pub-title", href ? "<a " + linkAttrs(href) + ">" + esc(p.title) + "</a>" : esc(p.title))
     );

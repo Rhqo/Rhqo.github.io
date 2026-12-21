@@ -16,7 +16,7 @@ Byungha Ko 의 홈페이지입니다. 빌드 과정이 없는 정적 사이트�
 | 경력·학력·수상·기술 | `EXPERIENCE`, `EDUCATION`, `AWARDS`, `SKILLS` |
 
 - 값이 `null` 인 링크는 아이콘과 버튼이 나타나지 않고, 비어 있는 목록의 섹션은 숨겨집니다.
-- 논문에 `thumb: "assets/img/….webp"` 를 주면 썸네일이, 없으면 `tag`(학회 약칭) 꼬리표가 표시됩니다.
+- 논문에 `thumb: "assets/img/….webp"` 를 주면 왼쪽에 썸네일이(그림 비율 그대로, 최대 380px 폭), 없으면 `tag`(학회 약칭) 꼬리표가 표시됩니다.
 - 일부 논문에만 `selected: true` 를 주면 `Selected | All` 탭이 생깁니다.
 - CV 는 PDF 를 `assets/pdf/` 에 넣고 `SITE.cvLink` 에 경로를 적으면 버튼이 생깁니다.
 

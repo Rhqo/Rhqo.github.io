@@ -77,7 +77,8 @@ const NEWS = [
 
 /* 논문
    category : "international" | "domestic" (둘 다 있으면 소제목으로 나눠 표시)
-   tag      : 왼쪽 꼬리표(학회 약칭). thumb 가 있으면 썸네일 위에 겹쳐 표시
+   tag      : 왼쪽 꼬리표(학회 약칭). thumb 가 있으면 제목 위에 표시
+   thumb    : 썸네일 그림 경로. 그림 비율 그대로 표시되므로 가로로 긴 그림이 잘 맞음
    date     : 정렬용 (YYYY-MM-DD). 월은 학회 개최 시기로 넣은 대략값
    links    : [{label, url}] 순서대로 버튼. 첫 링크가 제목 링크가 됨
    footnote / abstract / bibtex / note / thumb / selected 는 선택 사항 */
@@ -90,6 +91,7 @@ const PUBS = [
     title: "H2G: Hierarchy-Aware Hyperbolic Grouping for 3D Scenes",
     authors: "Byungha Ko*, Youngmin Lee*, Dong Hwan Kim",
     footnote: "* Equal contribution",
+    thumb: "assets/img/pub-h2g.webp",
     venue: "Advances in Neural Information Processing Systems (NeurIPS), Sydney, Australia",
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2605.11967" },
