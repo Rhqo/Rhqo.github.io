@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Byungha Ko</title>
+  <meta name="description" content="Byungha Ko — computer vision and multimodal learning. Vision-language models, visual foundation models, and robot vision.">
+  <link rel="canonical" href="https://rhqo.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Byungha Ko">
+  <meta property="og:description" content="Computer vision and multimodal learning — vision-language models, visual foundation models, and robot vision.">
+  <meta property="og:url" content="https://rhqo.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- 첫 페인트 전에 테마 적용(깜빡임 방지). 저장 키 "theme" 는 /blog(Quartz)와 공유됩니다. -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Ubuntu+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Byungha Ko",
+    "url": "https://rhqo.github.io/",
+    "sameAs": ["https://github.com/Rhqo"]
+  }
+  </script>
+</head>
+<body>
+  <div class="page">
+    <aside class="sidebar" id="sidebar"><!-- main.js 가 채웁니다 --></aside>
+
+    <main class="content">
+      <noscript>
+        <p>This page needs JavaScript to render its content. My study notes are at <a href="/blog/">/blog</a>.</p>
+      </noscript>
+
+      <section class="block" id="about" data-nav="About">
+        <h2>About Me</h2>
+        <div id="about-body"></div>
+        <div class="actions" id="about-actions"></div>
+      </section>
+
+      <section class="block" id="interests">
+        <h2>Research Interests</h2>
+        <div id="interests-body"></div>
+      </section>
+
+      <section class="block" id="news" data-nav="News">
+        <h2>News</h2>
+        <div id="news-body"></div>
+      </section>
+
+      <section class="block" id="publications" data-nav="Publications">
+        <h2>Publications</h2>
+        <div id="pubs-body"></div>
+      </section>
+
+      <section class="block" id="experience" data-nav="Experience">
+        <h2>Experience</h2>
+        <div id="experience-body"></div>
+      </section>
+
+      <section class="block" id="education" data-nav="Education">
+        <h2>Education</h2>
+        <div id="education-body"></div>
+      </section>
+
+      <section class="block" id="awards">
+        <h2>Honors &amp; Awards</h2>
+        <div id="awards-body"></div>
+      </section>
+
+      <section class="block" id="skills">
+        <h2>Skills</h2>
+        <div id="skills-body"></div>
+      </section>
+
+      <footer class="site-footer" id="footer"><!-- main.js 가 채웁니다 --></footer>
+    </main>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
