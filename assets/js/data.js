@@ -12,7 +12,7 @@ const SITE = {
   blog: null,
   cvLink: "assets/pdf/CV_Byungha_Ko.pdf",
   portrait: "assets/img/profile.webp",
-  updated: "2026-12-21",
+  updated: "2026-12-22",
 };
 
 const ABOUT_HTML = `
@@ -170,6 +170,14 @@ const PUBS = [
   },
 ];
 
+const PATENTS = [
+  {
+    year: "2025",
+    text: "Image-Based Hierarchical Plant Structure Segmentation for Plant Phenotyping",
+    detail: "Korean Patent Application No. 10-2025-0212596",
+  },
+];
+
 const EXPERIENCE = [
   {
     when: "Sep 2025 – Present",
@@ -218,7 +226,8 @@ const AWARDS = [
 ];
 
 const SKILLS = [
-  { label: "3D Vision", items: ["NeRF", "3D Gaussian Splatting (Nerfstudio, gsplat)", "COLMAP"] },
+  { label: "3D Vision", items: ["NeRF", "3D Gaussian Splatting (Nerfstudio, gsplat)", "COLMAP", "Open3D"] },
   { label: "Languages", items: ["Python", "C/C++", "C#"] },
-  { label: "Frameworks & Tools", items: ["PyTorch", "TensorFlow", "OpenCV", "Unity", "OpenGL"] },
+  { label: "Frameworks & Tools", items: ["PyTorch", "TensorFlow", "Hugging Face", "OpenCV", "FAISS", "Weights & Biases"] },
+  { label: "Simulation & Graphics", items: ["Unity", "MuJoCo", "OpenGL"] },
 ];

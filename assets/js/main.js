@@ -373,7 +373,7 @@
     }
   }
 
-  /* Experience / education / awards / skills */
+  /* Experience / education / lists / skills */
 
   function renderEntries(sectionId, bodyId, list) {
     if (!list.length) return hide(sectionId);
@@ -392,11 +392,11 @@
     });
   }
 
-  function renderAwards() {
-    if (!AWARDS.length) return hide("awards");
-    $("awards-body").innerHTML =
+  function renderList(sectionId, bodyId, list) {
+    if (!list.length) return hide(sectionId);
+    $(bodyId).innerHTML =
       '<ul class="plain prose">' +
-      AWARDS.map(function (a) {
+      list.map(function (a) {
         return (
           '<li><span class="when mono">' + esc(a.year) + "</span><div>" +
           '<div class="award-title">' + a.text + "</div>" +
@@ -463,9 +463,10 @@
     renderAbout();
     renderNews();
     renderPubs();
+    renderList("patents", "patents-body", PATENTS);
     renderEntries("experience", "experience-body", EXPERIENCE);
     renderEntries("education", "education-body", EDUCATION);
-    renderAwards();
+    renderList("awards", "awards-body", AWARDS);
     renderSkills();
     renderNav();
     renderFooter();
