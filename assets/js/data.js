@@ -1,25 +1,8 @@
-/* ==========================================================================
-   data.js — 홈페이지의 모든 내용은 이 파일에서만 고칩니다.
-   (index.html / style.css / main.js 는 건드릴 필요가 없습니다)
-
-   SITE        이름·소속·링크 등 기본 정보 (null 인 링크는 아이콘/버튼이 숨겨짐)
-   ABOUT_HTML  About 문단 (HTML 허용)
-   INTERESTS   연구 관심사 목록 (HTML 허용)
-   NEWS        소식. date 는 YYYY-MM-DD, 비어 있으면 섹션이 숨겨짐
-   PUBS        논문. selected:true 인 것은 Selected 탭에, 전부는 All 탭에 표시
-               (All 탭은 category 에 따라 International / Domestic / Preprints 순으로 나뉨)
-   EXPERIENCE / EDUCATION / AWARDS / SKILLS
-               비어 있는 섹션은 자동으로 숨겨집니다.
-
-   출처: CV (2026-12). 성적·전화번호는 싣지 않습니다.
-   ========================================================================== */
-
 const SITE = {
   name: "Byungha Ko",
   position: "M.S. Student",
   affiliation: "Korea University · KIST",
   affiliationLink: "https://www.korea.ac.kr",
-  // 수집 봇을 피하려고 메일 주소를 둘로 나눠 둡니다 (main.js 에서 합침)
   emailUser: "rhqo123",
   emailDomain: "gmail.com",
   github: "https://github.com/Rhqo",
@@ -27,7 +10,7 @@ const SITE = {
   linkedin: null,
   twitter: null,
   blog: null,
-  cvLink: "assets/pdf/CV_Byungha_Ko.pdf", // 전화번호·성적을 뺀 웹용 사본
+  cvLink: "assets/pdf/CV_Byungha_Ko.pdf",
   portrait: "assets/img/profile.webp",
   updated: "2026-12-21",
 };
@@ -51,12 +34,10 @@ const INTERESTS = [
   "3D Scene Understanding",
 ];
 
-/* 최신순으로 정렬되어 5개까지 보이고, 더 있으면 "Show all" 버튼이 생깁니다. html 은 HTML 허용.
-   학회 소식의 월은 학회 개최 시기로 넣은 대략값입니다. */
 const NEWS = [
   {
     date: "2026-12-02",
-    html: "Selected as a 2026 <strong>KIST Future Foundation–KT&amp;G Scholar</strong>.",
+    html: "Selected as a 2026 <strong>KIST Future Foundation-KT&amp;G Scholar</strong>.",
   },
   {
     date: "2026-09-24",
@@ -76,14 +57,6 @@ const NEWS = [
   },
 ];
 
-/* 논문
-   category : "preprint" | "international" | "domestic" (둘 이상 있으면 소제목으로 나눠 표시)
-   tag      : 왼쪽 꼬리표(학회 약칭). thumb 가 있으면 썸네일 위에 겹쳐 표시
-   thumb    : 썸네일 그림 경로. 190×112 칸에 맞춰 잘리므로 같은 비율(약 1.7:1)로 준비
-   date     : 정렬용 (YYYY-MM-DD). 월은 학회 개최 시기로 넣은 대략값
-   links    : [{label, url}] 순서대로 버튼. 첫 링크가 제목 링크가 됨
-   selected : true 면 Selected 탭에도 나오고, All 탭에서는 옅은 배경으로 강조됨
-   footnote / abstract / bibtex / note / thumb 는 선택 사항 */
 const PUBS = [
   {
     id: "lee2026every",
@@ -197,7 +170,6 @@ const PUBS = [
   },
 ];
 
-/* sub 와 bullets 는 HTML 허용. 항목마다 한 줄 요약만 둡니다. */
 const EXPERIENCE = [
   {
     when: "Sep 2025 – Present",
@@ -236,14 +208,13 @@ const EDUCATION = [
   },
 ];
 
-/* text 와 detail 은 HTML 허용. detail 은 선택 사항으로, 제목 아래 줄에 들여써서 표시됩니다. */
 const AWARDS = [
   {
     year: "2026",
-    text: "KIST Future Foundation–KT&amp;G Scholar (Scholarship Award)",
+    text: "KIST Future Foundation-KT&amp;G Scholar (Scholarship Award)",
     detail: "Selected as a 2026 scholar for academic and research achievements.",
   },
-  { year: "2023", text: "Top Prize, Graduation Project “VR Encounter-Type Haptic Keyboard”" },
+  { year: "2023", text: "Top Prize, Graduation Project \"VR Encounter-Type Haptic Keyboard\"" },
 ];
 
 const SKILLS = [

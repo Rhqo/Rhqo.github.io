@@ -1,10 +1,3 @@
-/* ==========================================================================
-   Byungha Ko — homepage
-   고정 사이드바 + 스크롤 본문 (Minimal Light 계열 레이아웃).
-   테마: 세리프 제목 + 짙은 녹색(forest) 포인트. 색은 아래 변수에서만 바꿉니다.
-   내용은 assets/js/data.js 에 있고, 이 파일은 모양만 담당합니다.
-   ========================================================================== */
-
 :root {
   --bg: #ffffff;
   --text: #2b312d;
@@ -69,10 +62,10 @@ strong, b { color: var(--text-strong); }
 
 :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 
-/* ---------- 레이아웃 ---------- */
+/* Layout */
 
 .page {
-  max-width: 960px; /* 본문 칸 약 620px: 한 줄 80~90자로 읽기 편한 폭 */
+  max-width: 960px;
   margin: 0 auto;
   padding: 0 24px;
   display: flex;
@@ -99,7 +92,7 @@ strong, b { color: var(--text-strong); }
   padding: 4em 0 50px;
 }
 
-/* ---------- 사이드바 ---------- */
+/* Sidebar */
 
 .avatar {
   display: block;
@@ -189,7 +182,7 @@ strong, b { color: var(--text-strong); }
   vertical-align: -1.5px;
 }
 
-/* ---------- 본문 공통 ---------- */
+/* Content */
 
 .block { margin-bottom: 44px; scroll-margin-top: 24px; }
 .block[hidden] { display: none; }
@@ -215,11 +208,9 @@ h3 {
   line-height: 1.2;
 }
 
-/* :where() 로 우선순위를 낮춰 아래의 목록 전용 규칙(.pubs, .plain …)이 이기게 한다 */
 :where(.block) p { margin: 0 0 12px; }
 :where(.block) ul { padding-left: 1.3em; margin: 0 0 12px; }
 
-/* 본문 속 링크는 색만으로 구분되지 않게 밑줄 */
 .prose a { text-decoration: underline; text-underline-offset: 2px; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
@@ -262,7 +253,7 @@ h3 {
   border: 0;
 }
 
-/* ---------- News ---------- */
+/* News */
 
 .news {
   margin: 16px 0 10px;
@@ -275,7 +266,7 @@ h3 {
 .news li { display: flex; gap: 14px; padding: 5px 0; font-size: 16px; }
 .news .when { flex: 0 0 80px; padding-top: 2px; white-space: nowrap; }
 
-/* ---------- Publications ---------- */
+/* Publications */
 
 .pub-tabs { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; }
 .pub-tab {
@@ -314,7 +305,6 @@ h3 {
 .pub.has-thumb { align-items: center; }
 .pub.is-selected { background: var(--tint); }
 
-/* 썸네일이 없을 때: 학회 약칭을 왼쪽 꼬리표로 */
 .pub-tag {
   flex: 0 0 68px;
   margin-top: 4px;
@@ -377,7 +367,7 @@ h3 {
   word-break: break-word;
 }
 
-/* ---------- Experience / Education ---------- */
+/* Experience / Education */
 
 .entry { display: flex; gap: 16px; margin-bottom: 20px; }
 .entry .when { flex: 0 0 164px; padding-top: 5px; white-space: nowrap; }
@@ -387,7 +377,7 @@ h3 {
 .entry-body ul { margin: 6px 0 0; padding-left: 1.15em; font-size: 15.5px; }
 .entry-body li { margin: 2px 0; }
 
-/* ---------- Awards / Skills ---------- */
+/* Awards / Skills */
 
 .plain { list-style: none; margin: 0; padding: 0; }
 .plain li { display: flex; gap: 12px; padding: 4px 0; font-size: 16px; }
@@ -399,7 +389,7 @@ h3 {
 .skills dt { flex: 0 0 164px; color: var(--text-strong); font-weight: 700; }
 .skills dd { margin: 0; }
 
-/* ---------- Footer ---------- */
+/* Footer */
 
 .site-footer {
   display: flex;
@@ -414,7 +404,7 @@ h3 {
 .site-footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .site-footer a:hover { color: var(--link-hover); }
 
-/* ---------- 모바일 상단 내비게이션 (데스크톱에서는 숨김) ---------- */
+/* Mobile */
 
 .topnav { display: none; }
 

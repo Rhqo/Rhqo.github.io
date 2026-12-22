@@ -1,6 +1,3 @@
-/* ==========================================================================
-   main.js — data.js 의 내용을 화면에 그립니다. 내용 수정은 data.js 에서 하세요.
-   ========================================================================== */
 (function () {
   "use strict";
 
@@ -17,7 +14,7 @@
     sun: "<svg viewBox=\"0 0 512 512\" aria-hidden=\"true\"><path d=\"M361.5 1.2c5 2.1 8.6 6.6 9.6 11.9L391 121l107.9 19.8c5.3 1 9.8 4.6 11.9 9.6s1.5 10.7-1.6 15.2L446.9 256l62.3 90.3c3.1 4.5 3.7 10.2 1.6 15.2s-6.6 8.6-11.9 9.6L391 391 371.1 498.9c-1 5.3-4.6 9.8-9.6 11.9s-10.7 1.5-15.2-1.6L256 446.9l-90.3 62.3c-4.5 3.1-10.2 3.7-15.2 1.6s-8.6-6.6-9.6-11.9L121 391 13.1 371.1c-5.3-1-9.8-4.6-11.9-9.6s-1.5-10.7 1.6-15.2L65.1 256 2.8 165.7c-3.1-4.5-3.7-10.2-1.6-15.2s6.6-8.6 11.9-9.6L121 121 140.9 13.1c1-5.3 4.6-9.8 9.6-11.9s10.7-1.5 15.2 1.6L256 65.1 346.3 2.8c4.5-3.1 10.2-3.7 15.2-1.6zM160 256a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zm224 0a128 128 0 1 0 -256 0 128 128 0 1 0 256 0z\"/></svg>",
   };
 
-  /* ---------- helpers ---------- */
+  /* Helpers */
 
   const $ = (id) => document.getElementById(id);
 
@@ -66,7 +63,7 @@
     }, 1600);
   }
 
-  /* ---------- sidebar ---------- */
+  /* Sidebar */
 
   function renderSidebar() {
     const side = $("sidebar");
@@ -106,7 +103,6 @@
       '<button class="theme-toggle" id="theme-toggle" type="button"></button>';
   }
 
-  /* 숨겨지지 않은 섹션만으로 내비게이션을 만든다 (사이드바 + 모바일 상단 바) */
   function renderNav() {
     const items = [];
     document.querySelectorAll("section.block[data-nav]").forEach(function (s) {
@@ -126,7 +122,6 @@
     top.setAttribute("aria-label", "Sections");
     document.body.insertBefore(top, document.body.firstChild);
 
-    /* 현재 보고 있는 섹션을 사이드바에서 강조 */
     if (!side || !("IntersectionObserver" in window)) return;
     const byId = {};
     side.querySelectorAll('a[href^="#"]').forEach(function (a) {
@@ -148,7 +143,7 @@
     });
   }
 
-  /* ---------- about / interests / news ---------- */
+  /* About / interests / news */
 
   function renderAbout() {
     const body = $("about-body");
@@ -208,7 +203,7 @@
     }
   }
 
-  /* ---------- publications ---------- */
+  /* Publications */
 
   function highlightMe(authors) {
     return esc(authors).split(esc(SITE.name)).join('<span class="me">' + esc(SITE.name) + "</span>");
@@ -305,7 +300,6 @@
     const selected = sorted.filter(function (p) { return p.selected; });
     const useTabs = selected.length > 0 && selected.length < sorted.length;
 
-    /* 전체 목록: category 가 둘 이상이면 소제목으로 나누고, 아니면 연도 구분선을 넣는다 */
     const allList = h("div");
     const groups = [];
     sorted.forEach(function (p) {
@@ -364,7 +358,6 @@
       root.appendChild(allList);
       setMode(false);
 
-      /* #논문id 로 들어오면 All 탭을 열어 해당 논문을 보여 준다 */
       const resolveHash = function () {
         const target = location.hash ? $(location.hash.slice(1)) : null;
         if (target && allList.contains(target)) {
@@ -373,7 +366,6 @@
         }
       };
       window.addEventListener("hashchange", resolveHash);
-      /* 같은 #링크를 다시 눌러도(해시가 안 바뀌어도) 동작하도록 */
       document.addEventListener("click", function (e) {
         if (e.target.closest && e.target.closest('a[href^="#"]')) setTimeout(resolveHash, 0);
       });
@@ -381,7 +373,7 @@
     }
   }
 
-  /* ---------- experience / education / awards / skills ---------- */
+  /* Experience / education / awards / skills */
 
   function renderEntries(sectionId, bodyId, list) {
     if (!list.length) return hide(sectionId);
@@ -425,7 +417,7 @@
       "</dl>";
   }
 
-  /* ---------- footer / email / theme ---------- */
+  /* Footer / email / theme */
 
   function renderFooter() {
     const f = $("footer");
@@ -434,7 +426,7 @@
       "<span>© " + new Date().getFullYear() + " " + esc(SITE.name) + "</span>" +
       (SITE.updated ? "<span>Last updated " + monthYear(SITE.updated) + "</span>" : "") +
       '<span>Layout after <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a>' +
-      ' and <a href="https://doranlyong.github.io/" target="_blank" rel="noopener">Guhnoo Yun</a>’s homepage</span>';
+      ' and <a href="https://doranlyong.github.io/" target="_blank" rel="noopener">Guhnoo Yun</a>\'s homepage</span>';
   }
 
   function initEmail() {
@@ -464,7 +456,7 @@
     label();
   }
 
-  /* ---------- boot ---------- */
+  /* Boot */
 
   document.addEventListener("DOMContentLoaded", function () {
     renderSidebar();
@@ -475,7 +467,7 @@
     renderEntries("education", "education-body", EDUCATION);
     renderAwards();
     renderSkills();
-    renderNav(); // 섹션 숨김 여부가 정해진 뒤에
+    renderNav();
     renderFooter();
     initEmail();
     initTheme();
