@@ -44,10 +44,6 @@ const NEWS = [
     html: 'One paper on hierarchical 3D scene grouping has been accepted to <strong>NeurIPS 2026</strong>. <a href="#ko2026h2g">[paper]</a> <a href="https://github.com/Rhqo/H2G" target="_blank" rel="noopener">[code]</a>',
   },
   {
-    date: "2026-07-01",
-    html: 'Two papers on context-aware daily-life monitoring with egocentric vision and EEG have been accepted to <strong>EMBC 2026</strong>. <a href="#kim2026pebci">[paper 1]</a> <a href="#hyung2026arousal">[paper 2]</a>',
-  },
-  {
     date: "2025-09-01",
     html: "Started my M.S. at Korea University, in the joint program with KIST.",
   },
