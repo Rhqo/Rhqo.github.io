@@ -23,16 +23,16 @@ I am a student researcher at the Intelligence and Interaction Research Center, K
 Before that, I received my B.S. in Computer Engineering from
 <a href="https://www.hongik.ac.kr" target="_blank" rel="noopener">Hongik University</a>.</p>
 <p>My research interests lie in computer vision and deep learning.
-Recently, I have been particularly interested in 3D scene understanding, hierarchical representation learning,
-and geometric deep learning.</p>
+Recently, I have been particularly interested in hierarchical representation learning, geometric deep learning,
+and 3D scene understanding.</p>
 <p><strong><em style="color:var(--heading)">I am looking for a Ph.D. position starting in Fall 2027.</em></strong></p>
 `;
 
 const INTERESTS = [
   "Computer Vision",
-  "3D Scene Understanding",
   "Hierarchical Representation Learning",
   "Geometric Deep Learning",
+  "3D Scene Understanding",
 ];
 
 const NEWS = [
