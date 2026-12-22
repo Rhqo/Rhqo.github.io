@@ -30,8 +30,9 @@ from images.</p>
 
 const INTERESTS = [
   "Computer Vision",
-  "Deep Learning",
   "3D Scene Understanding",
+  "Hierarchical Representation Learning",
+  "Geometric Deep Learning",
 ];
 
 const NEWS = [
