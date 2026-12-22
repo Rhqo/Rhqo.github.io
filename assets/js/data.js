@@ -105,7 +105,7 @@ const PUBS = [
     date: "2026-07-02",
     title: "PeBCI: Vision-Guided Brain-Computer Interface for Context-Aware Neural Decoding in Daily Life",
     authors: "Ye-Sung Kim, Minsu Kim, Wooseok Hyung, Byungha Ko, Guhnoo Yun, Dong Hwan Kim, Chang-Hwan Im",
-    venue: "48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) Late-Breaking Research Abstract, Toronto, Canada",
+    venue: "48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), Late-Breaking Research Abstract, Toronto, Canada",
     links: [],
   },
   {
@@ -115,7 +115,7 @@ const PUBS = [
     date: "2026-07-01",
     title: "Context-Aware Daily-Life Arousal Monitoring Using Egocentric Vision and EEG",
     authors: "Wooseok Hyung, Minsu Kim, Ye-Sung Kim, Joshua Lee, Byungha Ko, Guhnoo Yun, Dong Hwan Kim, Chang-Hwan Im",
-    venue: "48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) Late-Breaking Research Abstract, Toronto, Canada",
+    venue: "48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), Late-Breaking Research Abstract, Toronto, Canada",
     links: [],
   },
   {
