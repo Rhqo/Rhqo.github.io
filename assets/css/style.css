@@ -388,6 +388,7 @@ h3 {
 .skills div { display: flex; gap: 16px; padding: 4px 0; font-size: 16px; }
 .skills dt { flex: 0 0 164px; color: var(--text-strong); font-weight: 700; }
 .skills dd { margin: 0; }
+.skills dd span { display: inline-block; }
 
 /* Footer */
 

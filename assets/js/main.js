@@ -412,7 +412,10 @@
     $("skills-body").innerHTML =
       '<dl class="skills">' +
       SKILLS.map(function (s) {
-        return "<div><dt>" + esc(s.label) + "</dt><dd>" + s.items.map(esc).join(" · ") + "</dd></div>";
+        const items = s.items.map(function (x, i) {
+          return "<span>" + esc(x) + (i < s.items.length - 1 ? " ·" : "") + "</span>";
+        });
+        return "<div><dt>" + esc(s.label) + "</dt><dd>" + items.join(" ") + "</dd></div>";
       }).join("") +
       "</dl>";
   }
